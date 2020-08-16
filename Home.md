@@ -1,7 +1,7 @@
 Welcome to the password-generator wiki!
 
 Word list:
-word list used is the one created by EFF available in: (https://www.eff.org/deeplinks/2016/07/new-wordlists-random-passphrases)[https://www.eff.org/deeplinks/2016/07/new-wordlists-random-passphrases]
+word list used is the one created by EFF available in: https://www.eff.org/deeplinks/2016/07/new-wordlists-random-passphrases
 
 Symbols List:
 
